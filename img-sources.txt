@@ -8,7 +8,6 @@ cl-layout.webp https://images.squarespace-cdn.com/content/v1/69a3081c1d9a215a46a
 cl-photo.jpg https://images.squarespace-cdn.com/content/v1/69a3081c1d9a215a46ae7597/ccc93f1d-1b67-4343-91b3-bfce8e0fd31b/bhizduijhwkbrpxcrcql.jpg
 fsx-door.webp https://images.squarespace-cdn.com/content/v1/69a3081c1d9a215a46ae7597/b19d92d9-15bb-468d-a301-71ef74ec7dcb/fsx-doorside2.webp
 mini.png https://images.squarespace-cdn.com/content/v1/69a3081c1d9a215a46ae7597/b193c67a-765d-4ba4-9dc2-929b5ee1894c/J-Team-Legacy-Ventures-13.png?format=1500w
-campfire.jpg https://images.squarespace-cdn.com/content/v1/69a3081c1d9a215a46ae7597/bc1821ed-b7d0-4eea-b69f-3cc71dca7563/Campfire-1200x600.jpeg
 guest1.webp https://images.squarespace-cdn.com/content/v1/69a3081c1d9a215a46ae7597/a2d27c47-1925-4b80-b949-0ea9ad9e89e8/quest1.webp
 guest2.webp https://images.squarespace-cdn.com/content/v1/69a3081c1d9a215a46ae7597/e34c6785-dcdf-4f05-a8a5-b3ac9cd50a3c/guest2.webp
 guest3.webp https://images.squarespace-cdn.com/content/v1/69a3081c1d9a215a46ae7597/0f6696e7-09b0-40b3-920a-abf4ada47496/guest3.webp
