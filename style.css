@@ -38,8 +38,7 @@ h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;line-height:1.1;font-weight:700
 
 /* hero */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:center 60%/cover no-repeat;transform-origin:38% 62%;animation:zoomin 10s ease-out forwards}
-@keyframes zoomin{from{transform:scale(1)}to{transform:scale(1.22)}}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 65%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,34,51,.85) 0%,rgba(13,34,51,.55) 38%,rgba(13,34,51,.05) 62%,rgba(13,34,51,.45) 100%)}
 .hero{align-items:flex-start}
 .hero h1,.hero p.sub{text-shadow:0 2px 18px rgba(0,0,0,.45)}
@@ -170,7 +169,7 @@ footer a:hover{color:var(--sun2)}
 /* reveal */
 .rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero-bg{animation:none}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 
 @media (max-width:980px){
   .fleet,.reviews,.steps{grid-template-columns:1fr 1fr}
