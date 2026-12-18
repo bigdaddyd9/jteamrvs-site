@@ -57,7 +57,7 @@ h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;line-height:1.1;font-weight:700
 .strip{background:var(--navy);color:#fff;position:relative;z-index:3}
 .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:34px 0}
 .strip div{display:flex;gap:.9rem;align-items:center}
-.strip .ic{font-size:1.7rem;width:52px;height:52px;display:grid;place-items:center;border-radius:14px;background:rgba(255,255,255,.08);flex:none}
+.strip .ic{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;border:1.5px solid rgba(242,140,56,.55);color:var(--sun2);flex:none}
 .strip b{display:block;font-family:"Fraunces",serif;font-size:1.05rem}
 .strip small{opacity:.7}
 
