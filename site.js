@@ -23,3 +23,16 @@ document.querySelectorAll('form.card-form').forEach(f=>{
     setTimeout(done,2500);
   });
 });
+
+// Clear forms after sending: come back to a fresh form with a thank-you note.
+document.querySelectorAll('form.card-form').forEach(f=>{
+  const n=document.createElement('input');n.type='hidden';n.name='_next';
+  n.value=location.origin+location.pathname+'?sent=1#'+(f.closest('section')?.id||'');
+  f.appendChild(n);
+});
+addEventListener('pageshow',()=>document.querySelectorAll('form.card-form').forEach(f=>{f.reset();delete f.dataset.sent}));
+if(new URLSearchParams(location.search).get('sent')){
+  const f=document.querySelector('form.card-form');
+  if(f){const m=document.createElement('p');m.className='full sent-note';m.textContent='Thanks! Your message was sent. We\'ll get back to you soon.';f.prepend(m)}
+  history.replaceState(null,'',location.pathname+location.hash);
+}

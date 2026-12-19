@@ -156,6 +156,7 @@ form.card-form{background:#fff;border-radius:22px;padding:2.4rem;box-shadow:var(
 .card-form input:focus,.card-form textarea:focus,.card-form select:focus{outline:none;border-color:var(--sun);background:#fff}
 .card-form textarea{min-height:130px;resize:vertical}
 .card-form .btn{justify-content:center}
+.card-form .sent-note{background:#e8f6ec;color:#1d6b35;border-radius:12px;padding:.8rem 1rem;font-weight:600}
 .card-form .optin{display:flex;gap:.6rem;align-items:center;font-weight:500}
 .card-form .optin input{width:20px;height:20px;accent-color:var(--sun)}
 
