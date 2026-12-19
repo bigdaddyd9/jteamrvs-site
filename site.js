@@ -7,7 +7,7 @@ document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>
 const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();
 
 // Newsletter: when the box is ticked, add the person to the Kit list, then send the form as usual.
-const KIT_FORM_ID = ""; // Kit form id, e.g. "10339763". Empty = newsletter box hidden.
+const KIT_FORM_ID = "10355251"; // Kit form id, e.g. "10339763". Empty = newsletter box hidden.
 document.querySelectorAll('form.card-form').forEach(f=>{
   const box=f.querySelector('input[name="Newsletter"]');
   if(!box)return;
